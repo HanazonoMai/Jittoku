@@ -1,0 +1,29 @@
+[style name="our style"]
+[wait time="2.0" skippable="true"]
+join renko leftmost
+join merry rightmost
+renko: After all of that, ice cream! We were in space, Merry, and it’s almost winter and you want something cold!
+renko: Haha, I thought for sure you’d want to go for coffee or something hot after that.
+merry: Well, coffee did sound good but honestly even after that nap I’m very tired and I didn’t want to keep myself up.
+renko: We could have gotten decaf, you know.
+merry: Oh true, that completely slipped my mind!
+renko: Hahaha!
+merry: Haha!
+renko: But for real, how are you doing? That was sure…something we experienced.
+merry: I’m fine, don’t worry. After everything you told me about that you went through, my little nap wasn’t that big of a deal.
+renko: True, but that still doesn’t mean I can’t worry. I was pretty close to losing…
+merry: Losing? Losing what?
+renko: Erm, losing my flashlight! If I lost that, that creature probably would have jumped me!
+merry: Hmm…yeah that’s true. Then yep, you are lucky you didn’t lose it! I’m glad my gap worked too.
+merry: I think I’m getting a better handle on my powers. Hopefully an accident like that won’t happen again.
+renko: Even if it does, I’ll help get you out of any situation you get yourself in.
+merry: Thank you, Renko.
+renko: And hey, maybe we could practice a bit! You can start opening up small little gaps and try to bring things through them.
+renko: Erm…but try to avoid, like, ghosts and youkai and stuff like that, stick with the things that can’t move around.
+merry: Oh, that does sound like fun. I’ll make sure only to do it when you’re there with me.
+renko: I’ll be happy to help!
+merry: But for now…let’s just relax. Between classes and upcoming finals we won’t have much free time.
+renko: Ah yeah, I do need to study, ugh. Wanna do a study session tomorrow?
+merry: I have no objections to that.
+renko: It’s a date then!
+leave --All--

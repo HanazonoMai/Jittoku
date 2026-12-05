@@ -1,0 +1,107 @@
+[style name="our style"]
+join renko leftmost
+renko: Great, where am I now? This place definitely isn’t the TORIFUNE anymore. And it’s super…creepy. I feel like I’m being watched. I swear I see eyes everywhere.
+join merry (Ending) right
+merry: …
+renko: Huh? Merry?! Is that you?!
+merry: …
+renko: Oh thank god, finally! Come on, let's get out of here!
+merry: …
+renko: Merry? What’s wrong?
+[signal arg="join_yukari"]
+unknown: She can’t hear you at the moment.
+renko: ?!
+join yukari rightmost
+unknown: Hello, Ms. Usami. Please let me promptly introduce myself.
+yukari: I am Yukari Yakumo, or the mastermind behind this minor incident.
+yukari: Pleased to make your acquaintance.
+renko: I’m not! Why did you drag us here and what have you done to Merry?!
+yukari: Fufufu. My, my you’re so upset. Ms. Hearn is just sleeping. As for yourself, why not just sit down for a few minutes? Rest your weary legs.
+renko: No, no thank you.
+renko: Do you have any idea what kind of hell I’ve been through? Between that creature that’s been chasing me and all those puzzles you made me do!
+yukari: Ah yes, Nue did go a bit…overboard.
+yukari: I assure you didn’t intend to have her be so aggressive. But what can you do? She’s such an ancient youkai and they are quite a handful.
+yukari: An uncontrollable force of nature. Even more so when in an unknown environment.
+renko: What a convenient explanation, but I don’t care! Give me back Merry now!
+yukari: Ah, well you see no, I will not be doing that.
+renko: What? Why?! I completed your tests, your trials, or whatever. So let her go!
+yukari: Did you think going through all that was so that you could get her back?
+renko: Huh?!
+yukari: Oh, no, no, no. Going through all of that was for just you to get back home, not both of you.
+renko: W-what do you mean by that?
+yukari: Ms. Hearn’s powers are far too dangerous. It’s because of them the two of you were dragged here. Thus, it would be for the best if she stayed with me.
+yukari: Don’t you think so too, Merry? It would be such a shame if you accidentally put your dear friend through such a tribulation again.
+merry: …
+renko: So…after all that you just want me to abandon her.
+yukari: Think of it less like abandonment and more like…relinquishing her.
+yukari: I’m sure she would feel oh so terrible if something this harrowing happened to you again. It would be horrible if she were saddened if something happened to you, correct?
+renko: That’s, that’s true.
+yukari: So you agree. It would be the safest for you to just…let her go.
+renko: That’s also true…but…
+- 1. [Agree with Yukari]
+	renko: But…I…I guess you’re right. I really can’t really protect her or myself if her powers go haywire.
+	merry: …
+	yukari: She seems to be agreeing with you. She wants to make sure you stay safe as well, you know?
+	renko: Yeah…yeah I know. It just…hurts…
+	yukari: Hmm?
+	renko: To say goodbye.
+	yukari: Ah, I see. Yes, you are correct. You humans do have to suffer with saying farewell to your loved ones from time to time.
+	yukari: But look at it this way, you’re saying goodbye to Ms. Hearn on your own terms and not because the cruel mistress known as fate has taken that comfort from you.
+	renko: When you put it that way, I think I can live with that…Can I at least ask something?
+	yukari: I’ll allow it.
+	renko: Is…is there any chance, even the smallest one, that I’ll ever be able to see her again? Like in the future?
+	yukari: I can make no assurances one way or the other, so I will not delude you into thinking you will ever see her again.
+	renko: I…I see.
+	yukari: Think of it as a kindness from me. I will not give you some sort of false hope. Is there anything else you need to ask to set your heart at ease?
+	renko: Where will you be taking Merry? Is she going to be forced to stay on the TORIFUNE?
+	yukari: No, that would be far too cruel. Instead I’m going to spirit her away to the land I live in. Even the memory of her will probably fade relatively quickly.
+	renko: So…everyone will forget about her?
+	yukari: Yes.
+	renko: Even me?
+	yukari: It’s highly possible, almost certainly.
+	renko: Ah…
+	[signal arg="open_gap"]
+	yukari: But we’ve delayed long enough, it’s time for you to head home. I’ve opened up a gap that should safely send you back home.
+	yukari: Since you’ve survived all my tests, your spirit and body will both pass through safely.
+	renko: Wait, I can’t stay just a bit longer?! This is just so sudden and like-
+	yukari: If you do delay, you risk being lost in both space and time. This dreamstate can only stay open for so long.
+	yukari: Do you wish to have Maribel suffer knowing that you’ll be lost forever?
+	renko: I…no, no I don’t want that.
+	yukari: Then say your final goodbyes and be off. There’s not much time left.
+	[signal arg="bad_end"]
+	[wait time="2.0" skippable="true"]
+	renko: …Did I make the right choice?
+- 2. [Disagree with Yukari]
+	yukari: But?
+	renko: But I don't care. I don’t care what danger Merry might accidentally put me through.
+	renko: She’s my friend and I love her, so I don’t care what you are or what tests you want me to do, I’ll fight you as hard as I can to take her back!
+	yukari: …
+	renko: …?
+	yukari: Ohahahahaha!
+	yukari: Goodness, I’ve forgotten how entertaining humans can be. Brave or rather stupid too.
+	yukari: Well, it seems as if my warning has fallen of deaf ears, so very well you can have your Merry back.
+	renko: Really? Just like that? No tricks?
+	yukari: No, no tricks, but be warned a day will come where Maribel’s powers might spin out of control and when that time comes…
+	yukari: I will take her from you.
+	renko: Then if that happens, I’ll try my hardest to get her back, just like I did today.
+	yukari: I will hold you to that.
+	leave yukari
+	[signal arg="good_end"]
+	[wait time="2.0" skippable="true"]
+	renko: Damn…she’s creepy.
+	merry: Hmmm…ah?
+	renko: Merry, you’re awake! Are you alright?
+	merry: Yes, but I was having…such an odd dream.
+	merry: I saw you running around and this creature was chasing after you. And I also heard this woman’s voice. It was all so very confusing.
+	renko: Hehe, yeah that does sound like a weird dream. I’m just glad you’re okay. Can you move?
+	merry: I’m not in any pain so I think so, but oh my where are we? Is this where we ended up after going through that dark patch?
+	renko: Something like that. I still don’t see a way outta here though. I looked around why you were passed out, but couldn't find any clues.
+	merry: Hmm, well there’s something different about this space. Parts of it almost smell like Earth. I…I might be able to open a gap and get us back home.
+	renko: Really?!
+	merry: Hmhmm!
+	[signal arg="open_gap"]
+	renko: Great!
+	renko: How about when we get back we go out for some coffee or tea? After all this, some time to unwind sounds great.
+	merry: Or maybe even some curry or omelets!
+	renko: Whatever works best for you Merry. I’ll follow you to the ends of the Earth.
+	renko: Or even the deepest reaches of space.

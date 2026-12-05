@@ -58,10 +58,13 @@ directories/dch_directory={
 "yukari": "res://Dialogue/yukari.dch"
 }
 directories/dtl_directory={
+"BadEndingEpilogue": "res://Dialogue/BadEndingEpilogue.dtl",
+"GoodEndingEpilogue": "res://Dialogue/GoodEndingEpilogue.dtl",
 "MeetingDoremy": "res://Dialogue/timelines/MeetingDoremy.dtl",
 "MeetingEiki": "res://Dialogue/timelines/MeetingEiki.dtl",
 "MerryTaken": "res://Dialogue/MerryTaken.dtl",
 "NueTalk": "res://Dialogue/NueTalk.dtl",
+"YukariEndingChoice": "res://Dialogue/YukariEndingChoice.dtl",
 "YukariTalkandEnding": "res://Dialogue/YukariTalkandEnding.dtl",
 "opening": "res://Dialogue/opening.dtl",
 "testline": "res://testline.dtl"

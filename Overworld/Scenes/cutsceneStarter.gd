@@ -8,6 +8,7 @@ extends NinePatchRect
 var room : Node
 
 signal finished
+signal dialogic_event(arg : String)
 
 func _ready():
 	room = get_parent()
@@ -20,6 +21,7 @@ func start():
 		return
 	print("Starting scene ", cutsceneID)
 	Dialogic.process_mode = Node.PROCESS_MODE_ALWAYS
+	Dialogic.signal_event.connect(dialogic_event.emit)
 	if pauseGame:
 		get_tree().paused = true
 	#room.set_process(false)

@@ -64,13 +64,15 @@ sources/1 = SubResource("TileSetAtlasSource_gqs0p")
 script/source = "extends Marker2D
 
 var ended = false
+var good_ending = true
+
+@export_file(\"*.dtl\") var good_epilogue : String
+@export_file(\"*.dtl\") var bad_epilogue : String
 
 func cutsceneDone():
-	var tween = create_tween()
-	tween.tween_property($\"../YukariSprite\", \"modulate\", Color.TRANSPARENT, 2.0)
+	pass
 
 func ending(player : Node2D):
-	print(\"End\")
 	player.set_process(false)
 	player.set_process_input(false)
 	player.set_physics_process(false)
@@ -79,6 +81,11 @@ func ending(player : Node2D):
 	tween.parallel().tween_property(player.get_node(\"CanvasLayer/ProgressBar\"), \"modulate\", Color.TRANSPARENT, 2.0)
 	tween.parallel().tween_property($\"../CanvasModulate\", \"color\", Color.WHITE, 2.0)
 	await tween.finished
+	get_tree().paused = true
+	var epilogue = Dialogic.start(good_epilogue if good_ending else bad_epilogue)
+	epilogue.process_mode = Node.PROCESS_MODE_ALWAYS
+	await Dialogic.timeline_ended
+	get_tree().paused = false
 	var tween2 = create_tween()
 	tween2.tween_property($\"../creditsLayer/credits\", \"modulate\", Color.WHITE, 5.0)
 	ended = true
@@ -91,6 +98,23 @@ func _input(event: InputEvent) -> void:
 func _notification(what: int) -> void:
 	if what == NOTIFICATION_WM_CLOSE_REQUEST and ended:
 		get_tree().quit()
+
+
+func _on_dialogic_event(arg: String) -> void:
+	if arg == \"open_gap\":
+		$\"../gap\".open = true
+	elif arg == \"join_yukari\":
+		var tween = create_tween()
+		tween.tween_property($\"../YukariSprite\", \"modulate\", Color.WHITE, 2.0)
+	elif arg == \"good_end\":
+		var tween = create_tween()
+		tween.tween_property($\"../YukariSprite\", \"modulate\", Color.TRANSPARENT, 2.0)
+		good_ending = true
+	elif arg == \"bad_end\":
+		var tween = create_tween()
+		tween.tween_property($\"../YukariSprite\", \"modulate\", Color.TRANSPARENT, 2.0)
+		tween.parallel().tween_property($\"../MaribelSprite\", \"modulate\", Color.TRANSPARENT, 2.0)
+		good_ending = false
 "
 
 [node name="testScene" type="Node2D" unique_id=367241156]
@@ -122,19 +146,23 @@ position = Vector2(928, 480)
 position = Vector2(927, 495)
 
 [node name="YukariSprite" type="Sprite2D" parent="." unique_id=1116827875]
+process_mode = 3
+modulate = Color(1, 1, 1, 0)
 position = Vector2(957, -568)
 scale = Vector2(0.24316393, 0.24316393)
 texture = ExtResource("6_rsqd0")
 
 [node name="CutsceneStarter" parent="." unique_id=40472308 instance=ExtResource("8_m13vo")]
+process_mode = 3
 offset_left = 702.0
 offset_top = -524.0
 offset_right = 1152.0
 offset_bottom = -492.0
-dialogueName = "uid://cfmvuyg3d1wdg"
+dialogueName = "uid://c365qaxflhks3"
 cutsceneID = "ending"
 
 [node name="MaribelSprite" type="Sprite2D" parent="." unique_id=707029732]
+process_mode = 3
 position = Vector2(929, -550)
 scale = Vector2(0.24316393, 0.24316393)
 texture = ExtResource("8_rsqd0")
@@ -145,8 +173,11 @@ open = false
 teleport_target = NodePath("../endPoint")
 
 [node name="endPoint" type="Marker2D" parent="." unique_id=1140557666]
+process_mode = 3
 position = Vector2(996, -2129)
 script = SubResource("GDScript_xmnp2")
+good_epilogue = "uid://3rudsq4yht2j"
+bad_epilogue = "uid://b4yd6yn3t0dpe"
 
 [node name="creditsLayer" type="CanvasLayer" parent="." unique_id=2014501118]
 
@@ -195,6 +226,6 @@ SilvarusLupus[/font_size]
 fit_content = true
 horizontal_alignment = 1
 
+[connection signal="dialogic_event" from="CutsceneStarter" to="endPoint" method="_on_dialogic_event"]
 [connection signal="finished" from="CutsceneStarter" to="endPoint" method="cutsceneDone"]
-[connection signal="finished" from="CutsceneStarter" to="gap" method="set" binds= [&"open", true]]
 [connection signal="teleported" from="gap" to="endPoint" method="ending"]
