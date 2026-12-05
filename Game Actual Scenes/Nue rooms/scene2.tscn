@@ -82,13 +82,9 @@ func _on_body_entered(body: Node2D) -> void:
 	
 	
 	player.process_mode = Node.PROCESS_MODE_DISABLED
-	var tween = create_tween()
-	tween.tween_property(nue, \"global_position\", nuePoint.global_position, 1.0).set_ease(Tween.EASE_OUT)
-	await tween.finished
-	nue.get_node(\"Growl\").process_mode = Node.PROCESS_MODE_ALWAYS
-	nue.get_node(\"Growl\").play()
 	
 	$\"../CutsceneStarter\".start()
+	await Dialogic.timeline_ended
 	
 	player.process_mode = Node.PROCESS_MODE_INHERIT
 	
@@ -98,6 +94,18 @@ func _on_body_entered(body: Node2D) -> void:
 	tween2.tween_property(nue, \"global_position\", nuePoint2.global_position, 4).set_ease(Tween.EASE_OUT)
 	
 	
+
+func join_nue():
+	var tween = create_tween()
+	tween.tween_property(nue, \"global_position\", nuePoint.global_position, 1.0).set_ease(Tween.EASE_OUT)
+	await tween.finished
+	nue.get_node(\"Growl\").process_mode = Node.PROCESS_MODE_ALWAYS
+	nue.get_node(\"Growl\").play()
+	
+
+func _on_dialogic_event(arg: String) -> void:
+	if arg == \"join_nue\":
+		join_nue()
 "
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_h36k4"]
@@ -173,6 +181,7 @@ position = Vector2(1374, 1050)
 position = Vector2(991, 1050)
 
 [node name="Area2D" type="Area2D" parent="." unique_id=662109444]
+process_mode = 3
 position = Vector2(1183, 115)
 scale = Vector2(1, 0.99999994)
 monitorable = false
@@ -192,3 +201,4 @@ cutsceneID = "nue"
 
 [connection signal="full" from="sensor" to="door" method="_onFull"]
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
+[connection signal="dialogic_event" from="CutsceneStarter" to="Area2D" method="_on_dialogic_event"]
