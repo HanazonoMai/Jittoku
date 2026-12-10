@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://caxah78h5t416"
+path="res://.godot/imported/Ambience_Cave_00.mp3-fa102bad0fdea567d17d52afff57129f.mp3str"
+
+[deps]
+
+source_file="res://Sound/Fantasy Sound Library/Mp3/Ambience_Cave_00.mp3"
+dest_files=["res://.godot/imported/Ambience_Cave_00.mp3-fa102bad0fdea567d17d52afff57129f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

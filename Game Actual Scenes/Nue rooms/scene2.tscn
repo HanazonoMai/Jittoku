@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://dpge3s2x22f1j"]
 
 [ext_resource type="Script" uid="uid://dmht3dyok4j5n" path="res://Overworld/Scenes/overworldScene.gd" id="1_h36k4"]
-[ext_resource type="AudioStream" uid="uid://ba2hmkbsel372" path="res://Music/First theme_3.ogg" id="2_34a0r"]
+[ext_resource type="AudioStream" uid="uid://caxah78h5t416" path="res://Sound/Fantasy Sound Library/Mp3/Ambience_Cave_00.mp3" id="2_couen"]
 [ext_resource type="TileSet" uid="uid://dyhwd6hgcdg2u" path="res://TorifuneTileset.tres" id="3_couen"]
 [ext_resource type="Texture2D" uid="uid://brweuixocegk3" path="res://Overworld/Tilesets/HIFUUFWALLFIX.png" id="4_tahav"]
 [ext_resource type="TileSet" uid="uid://dxhgcaiw0uhss" path="res://Overworld/Tilesets/barrierTileset.tres" id="5_couen"]
@@ -92,7 +92,7 @@ size = Vector2(268, 230.99995)
 
 [node name="testScene" type="Node2D" unique_id=367241156]
 script = ExtResource("1_h36k4")
-music = ExtResource("2_34a0r")
+music = ExtResource("2_couen")
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1013779236]
 visible = false
