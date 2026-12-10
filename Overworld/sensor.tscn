@@ -24,12 +24,24 @@ metadata/_snap_enabled = true
 [sub_resource type="CircleShape2D" id="CircleShape2D_f6a36"]
 radius = 16.51
 
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_i4poh"]
+light_mode = 1
+
+[sub_resource type="Gradient" id="Gradient_0u81u"]
+offsets = PackedFloat32Array(0.6728395, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="Gradient" id="Gradient_i4poh"]
+offsets = PackedFloat32Array(0.5740741, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
 [node name="sensor" type="StaticBody2D" unique_id=1941800079]
 scale = Vector2(2, 2)
 collision_layer = 128
 script = ExtResource("1_7dht3")
 pitchUp = 1.5
 soundLoopTime = 0.75
+particlesFullColor = Color(0.7294118, 1, 1, 0.6666667)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1809846294]
 position = Vector2(-0.5, 6)
@@ -68,6 +80,39 @@ monitoring = false
 [node name="CollisionShape2D" type="CollisionShape2D" parent="MonitorableArea" unique_id=554149632]
 position = Vector2(0, -2.5)
 shape = SubResource("CircleShape2D_f6a36")
+
+[node name="Particles" type="CPUParticles2D" parent="." unique_id=2046135687]
+material = SubResource("CanvasItemMaterial_i4poh")
+position = Vector2(-0.5, -6)
+emitting = false
+amount = 12
+lifetime = 3.0
+emission_shape = 3
+emission_rect_extents = Vector2(14, 6)
+direction = Vector2(0, 0)
+gravity = Vector2(0, -10)
+scale_amount_min = 2.0
+scale_amount_max = 2.0
+color = Color(1, 1, 0.6431373, 0.36078432)
+color_ramp = SubResource("Gradient_0u81u")
+
+[node name="ParticlesBoom" type="CPUParticles2D" parent="." unique_id=871916384]
+material = SubResource("CanvasItemMaterial_i4poh")
+position = Vector2(-0.5, -6)
+emitting = false
+amount = 16
+lifetime = 0.75
+one_shot = true
+explosiveness = 1.0
+direction = Vector2(0, 0)
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 20.0
+initial_velocity_max = 25.0
+scale_amount_min = 2.0
+scale_amount_max = 2.0
+color = Color(0.60784316, 1, 0.81960785, 0.7019608)
+color_ramp = SubResource("Gradient_i4poh")
 
 [connection signal="area_entered" from="Area2D" to="." method="_onAreaEntered"]
 [connection signal="area_exited" from="Area2D" to="." method="_onAreaExited"]
