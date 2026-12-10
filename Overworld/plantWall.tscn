@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://uuv0j6uksd50"]
+
+[ext_resource type="Texture2D" uid="uid://ciiafp3ae15bi" path="res://Overworld/all_plants.png" id="1_r6byx"]
+
+[node name="PlantWall" type="Sprite2D" unique_id=1989876548]
+scale = Vector2(2, 2)
+texture = ExtResource("1_r6byx")
+hframes = 3
+region_enabled = true
+region_rect = Rect2(0, 0, 96, 64)

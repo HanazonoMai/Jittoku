@@ -9,6 +9,8 @@
 [ext_resource type="PackedScene" uid="uid://dvh30xtsa3ep0" path="res://Overworld/sceneSwitcherTransparent.tscn" id="6_qf3mj"]
 [ext_resource type="PackedScene" uid="uid://mtqc0nl07ph" path="res://Overworld/door.tscn" id="7_1yoqa"]
 [ext_resource type="PackedScene" uid="uid://costleipeklmp" path="res://Overworld/sensor.tscn" id="8_lsd5q"]
+[ext_resource type="PackedScene" uid="uid://bkh3ipuagqbqw" path="res://Overworld/plantFloor.tscn" id="10_8lheh"]
+[ext_resource type="PackedScene" uid="uid://uuv0j6uksd50" path="res://Overworld/plantWall.tscn" id="11_3e6um"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gqs0p"]
 texture = ExtResource("4_3e6um")
@@ -105,6 +107,45 @@ position = Vector2(544, 64)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1412703857]
 position = Vector2(-16, 0)
 shape = SubResource("RectangleShape2D_1ptfn")
+
+[node name="PlantFloor" parent="." unique_id=1989876548 instance=ExtResource("10_8lheh")]
+position = Vector2(451, 148)
+
+[node name="PlantFloor2" parent="." unique_id=732565612 instance=ExtResource("10_8lheh")]
+position = Vector2(412, 166)
+frame = 3
+
+[node name="PlantFloor3" parent="." unique_id=241659422 instance=ExtResource("10_8lheh")]
+position = Vector2(321, -61)
+frame = 1
+
+[node name="PlantFloor4" parent="." unique_id=2105260115 instance=ExtResource("10_8lheh")]
+position = Vector2(277, -51)
+frame = 2
+
+[node name="PlantWall" parent="." unique_id=1520294136 instance=ExtResource("11_3e6um")]
+position = Vector2(165, -128)
+frame = 2
+
+[node name="PlantWall2" parent="." unique_id=1929134823 instance=ExtResource("11_3e6um")]
+position = Vector2(135, -128)
+
+[node name="PlantWall3" parent="." unique_id=1387741871 instance=ExtResource("11_3e6um")]
+position = Vector2(601, -508)
+frame = 1
+
+[node name="PlantFloor5" parent="." unique_id=982063845 instance=ExtResource("10_8lheh")]
+position = Vector2(614, -243)
+frame = 1
+
+[node name="PlantFloor6" parent="." unique_id=1525504543 instance=ExtResource("10_8lheh")]
+position = Vector2(597, -219)
+scale = Vector2(-2, 2)
+frame = 1
+
+[node name="PlantFloor7" parent="." unique_id=1166407966 instance=ExtResource("10_8lheh")]
+position = Vector2(625, -273)
+frame = 2
 
 [connection signal="full" from="sensor2" to="door" method="_onFull"]
 [connection signal="full" from="sensor" to="door" method="_onFull"]

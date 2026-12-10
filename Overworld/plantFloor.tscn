@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bkh3ipuagqbqw"]
+
+[ext_resource type="Texture2D" uid="uid://ciiafp3ae15bi" path="res://Overworld/all_plants.png" id="1_tsdlf"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xmnp2"]
+radius = 5.0
+
+[node name="PlantFloor" type="Sprite2D" unique_id=1989876548]
+scale = Vector2(2, 2)
+texture = ExtResource("1_tsdlf")
+hframes = 4
+region_enabled = true
+region_rect = Rect2(0, 64, 128, 32)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=118816529]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=190397642]
+position = Vector2(1, -2)
+shape = SubResource("CircleShape2D_xmnp2")

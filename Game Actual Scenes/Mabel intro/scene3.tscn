@@ -10,6 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://mtqc0nl07ph" path="res://Overworld/door.tscn" id="7_0b5yi"]
 [ext_resource type="PackedScene" uid="uid://costleipeklmp" path="res://Overworld/sensor.tscn" id="8_ccbx0"]
 [ext_resource type="PackedScene" uid="uid://b2r0y8jx6rwuq" path="res://Overworld/chargeStation.tscn" id="9_epon8"]
+[ext_resource type="PackedScene" uid="uid://uuv0j6uksd50" path="res://Overworld/plantWall.tscn" id="11_xi71k"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gqs0p"]
 texture = ExtResource("4_r16bi")
@@ -98,5 +99,20 @@ position = Vector2(2144, 512)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=583862259]
 position = Vector2(0, 8)
 shape = SubResource("RectangleShape2D_1ptfn")
+
+[node name="PlantWall" parent="." unique_id=1989876548 instance=ExtResource("11_xi71k")]
+position = Vector2(1069, 310)
+
+[node name="PlantWall2" parent="." unique_id=1607833790 instance=ExtResource("11_xi71k")]
+position = Vector2(1242, 259)
+frame = 1
+
+[node name="PlantWall3" parent="." unique_id=28929551 instance=ExtResource("11_xi71k")]
+position = Vector2(975, 260)
+scale = Vector2(-2, 2)
+frame = 1
+
+[node name="PlantWall4" parent="." unique_id=1313014452 instance=ExtResource("11_xi71k")]
+position = Vector2(1754, 262)
 
 [connection signal="full" from="sensor" to="door" method="_onFull"]

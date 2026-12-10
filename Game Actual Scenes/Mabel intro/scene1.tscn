@@ -13,6 +13,8 @@
 [ext_resource type="PackedScene" uid="uid://b2r0y8jx6rwuq" path="res://Overworld/chargeStation.tscn" id="9_7iplx"]
 [ext_resource type="PackedScene" uid="uid://cw44o86ctokha" path="res://Overworld/Scenes/cutsceneStarter.tscn" id="11_0fhgb"]
 [ext_resource type="PackedScene" uid="uid://1twqowpwuhjg" path="res://Overworld/WallLight/wallLight.tscn" id="13_5wyjl"]
+[ext_resource type="PackedScene" uid="uid://uuv0j6uksd50" path="res://Overworld/plantWall.tscn" id="14_qylps"]
+[ext_resource type="PackedScene" uid="uid://bkh3ipuagqbqw" path="res://Overworld/plantFloor.tscn" id="15_upuir"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gqs0p"]
 texture = ExtResource("4_1vxtp")
@@ -67,11 +69,11 @@ tile_map_data = PackedByteArray("AAAZAAQAAQABAAIAAAAZAAUAAQABAAIAAAAZAAYAAQABAAI
 tile_set = ExtResource("5_foh6g")
 
 [node name="playerOverworld" parent="." unique_id=482381845 node_paths=PackedStringArray("follower") instance=ExtResource("5_ypauy")]
-position = Vector2(928, 480)
+position = Vector2(928, 416)
 follower = NodePath("../FollowerOverworld")
 
 [node name="FollowerOverworld" parent="." unique_id=358328482 node_paths=PackedStringArray("leader") instance=ExtResource("6_b6gua")]
-position = Vector2(880, 480)
+position = Vector2(880, 416)
 leader = NodePath("../playerOverworld")
 
 [node name="spawnPoint" type="Marker2D" parent="." unique_id=404845328]
@@ -99,13 +101,55 @@ position = Vector2(1634, 541)
 
 [node name="CutsceneStarter" parent="." unique_id=40472308 instance=ExtResource("11_0fhgb")]
 offset_left = 896.0
-offset_top = 384.0
+offset_top = 259.0
 offset_right = 1024.0
-offset_bottom = 640.0
+offset_bottom = 576.0
 dialogueName = "uid://bjp1vi8g186if"
 cutsceneID = "Opening"
 
 [node name="wallLight" parent="." unique_id=1354274070 instance=ExtResource("13_5wyjl")]
 position = Vector2(1887, 282)
+
+[node name="Plant" parent="." unique_id=1989876548 instance=ExtResource("14_qylps")]
+position = Vector2(990, 197)
+frame = 1
+
+[node name="Plant2" parent="." unique_id=854082168 instance=ExtResource("14_qylps")]
+position = Vector2(1570, 197)
+frame = 2
+
+[node name="Plant3" parent="." unique_id=2011287274 instance=ExtResource("14_qylps")]
+position = Vector2(931, 196)
+
+[node name="Plant4" parent="." unique_id=695736398 instance=ExtResource("14_qylps")]
+position = Vector2(1870, 216)
+
+[node name="Plant5" parent="." unique_id=352774400 instance=ExtResource("15_upuir")]
+position = Vector2(863, 283)
+frame = 3
+
+[node name="PlantFloor" parent="." unique_id=1279939299 instance=ExtResource("15_upuir")]
+position = Vector2(1016, 539)
+frame = 2
+
+[node name="PlantFloor2" parent="." unique_id=2017647650 instance=ExtResource("15_upuir")]
+position = Vector2(1042, 523)
+
+[node name="PlantFloor3" parent="." unique_id=717804622 instance=ExtResource("15_upuir")]
+position = Vector2(1465, 268)
+frame = 1
+
+[node name="PlantFloor4" parent="." unique_id=47892769 instance=ExtResource("15_upuir")]
+position = Vector2(1441, 302)
+frame = 3
+
+[node name="PlantFloor5" parent="." unique_id=1254533693 instance=ExtResource("15_upuir")]
+position = Vector2(1588, 573)
+
+[node name="PlantFloor6" parent="." unique_id=290912789 instance=ExtResource("15_upuir")]
+position = Vector2(1568, 557)
+
+[node name="PlantFloor7" parent="." unique_id=1540527257 instance=ExtResource("15_upuir")]
+position = Vector2(1554, 571)
 
 [connection signal="full" from="sensor" to="door" method="_onFull"]
