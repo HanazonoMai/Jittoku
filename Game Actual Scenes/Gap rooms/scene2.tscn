@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dmht3dyok4j5n" path="res://Overworld/Scenes/overworldScene.gd" id="1_e66pu"]
 [ext_resource type="AudioStream" uid="uid://ba2hmkbsel372" path="res://Music/First theme_3.ogg" id="2_625rc"]
-[ext_resource type="Texture2D" uid="uid://dohju6muhpxji" path="res://Overworld/Tilesets/HIFUUFLOOR.png" id="3_lyw6m"]
+[ext_resource type="TileSet" uid="uid://dyhwd6hgcdg2u" path="res://TorifuneTileset.tres" id="3_lyw6m"]
 [ext_resource type="Texture2D" uid="uid://brweuixocegk3" path="res://Overworld/Tilesets/HIFUUFWALLFIX.png" id="4_ffotq"]
 [ext_resource type="PackedScene" uid="uid://dtpiv5j0ufrcs" path="res://Overworld/playerOverworld.tscn" id="5_625rc"]
 [ext_resource type="TileSet" uid="uid://dxhgcaiw0uhss" path="res://Overworld/Tilesets/barrierTileset.tres" id="5_lyw6m"]
@@ -12,27 +12,6 @@
 [ext_resource type="PackedScene" uid="uid://b2r0y8jx6rwuq" path="res://Overworld/chargeStation.tscn" id="9_5ul56"]
 [ext_resource type="PackedScene" uid="uid://co3tpkk01o00t" path="res://Overworld/gap.tscn" id="10_job65"]
 [ext_resource type="PackedScene" uid="uid://1twqowpwuhjg" path="res://Overworld/WallLight/wallLight.tscn" id="11_625rc"]
-
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lh8g8"]
-texture = ExtResource("3_lyw6m")
-texture_region_size = Vector2i(32, 32)
-2:0/0 = 0
-1:0/0 = 0
-2:1/0 = 0
-1:1/0 = 0
-0:1/0 = 0
-0:0/0 = 0
-0:2/0 = 0
-1:2/0 = 0
-2:2/0 = 0
-2:3/0 = 0
-1:3/0 = 0
-0:3/0 = 0
-
-[sub_resource type="TileSet" id="TileSet_iefw6"]
-tile_size = Vector2i(32, 32)
-physics_layer_0/collision_layer = 128
-sources/3 = SubResource("TileSetAtlasSource_lh8g8")
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gqs0p"]
 texture = ExtResource("4_ffotq")
@@ -75,7 +54,7 @@ color = Color(0.15384997, 0.06299999, 0.3, 0.7882353)
 z_index = -16
 scale = Vector2(2, 2)
 tile_map_data = PackedByteArray("AAARAAsAAwACAAMAAAASAAsAAwACAAMAAAATAAsAAwACAAMAAAARAAoAAwACAAMAAAASAAoAAwACAAMAAAATAAoAAwACAAMAAAARAAkAAwACAAMAAAASAAkAAwACAAMAAAATAAkAAwACAAMAAAARAAcAAwACAAMAAAARAAgAAwACAAMAAAASAAgAAwACAAMAAAATAAgAAwACAAMAAAATAAcAAwACAAMAAAASAAcAAwACAAMAAAASAAYAAwACAAMAAAASAAUAAwACAAMAAAASAAQAAwACAAMAAAASAAMAAwACAAMAAAASAAIAAwACAAMAAAASAAEAAwACAAMAAAAQAAcAAwACAAMAAAAQAAgAAwACAAMAAAAPAAgAAwACAAMAAAAMAAgAAwACAAMAAAAMAAcAAwACAAMAAAANAAcAAwABAAEAAAAOAAcAAwACAAMAAAAPAAcAAwACAAMAAAAOAAgAAwACAAMAAAANAAgAAwACAAMAAAAUAAgAAwACAAMAAAAUAAcAAwACAAMAAAAVAAcAAwACAAMAAAAWAAcAAwACAAMAAAAXAAcAAwABAAAAAAAYAAcAAwACAAMAAAAYAAgAAwACAAMAAAAVAAgAAwACAAMAAAAWAAgAAwACAAMAAAAXAAgAAwACAAMAAAAMAAYAAwAAAAMAAAANAAYAAwAAAAMAAAAOAAYAAwAAAAMAAAAPAAYAAwAAAAMAAAAQAAYAAwAAAAMAAAARAAYAAwAAAAMAAAATAAYAAwAAAAMAAAAUAAYAAwAAAAMAAAAVAAYAAwAAAAMAAAAWAAYAAwAAAAMAAAAXAAYAAwAAAAMAAAAYAAYAAwAAAAMAAAASAAAAAwACAAMAAAASAP//AwACAAMAAAASAP7/AwACAAMAAAASAP3/AwACAAMAAAARAP3/AwACAAMAAAAQAP3/AwACAAMAAAAPAP3/AwACAAMAAAATAP3/AwACAAMAAAAUAP3/AwACAAMAAAAVAP3/AwACAAMAAAAVAPz/AwAAAAMAAAAUAPz/AwAAAAMAAAATAPz/AwAAAAMAAAASAPz/AwAAAAMAAAARAPz/AwAAAAMAAAAQAPz/AwAAAAMAAAAPAPz/AwAAAAMAAAAOAPz/AwAAAAMAAAANAPz/AwAAAAMAAAANAP3/AwACAAMAAAAOAP3/AwACAAMAAAAWAPz/AwAAAAMAAAAWAP3/AwACAAMAAAAXAP3/AwACAAMAAAAXAPz/AwAAAAMAAAAWAAAAAwACAAMAAAAWAAEAAwACAAMAAAAXAAAAAwACAAMAAAAXAAEAAwACAAMAAAAYAAAAAwAAAAMAAAAYAAEAAwACAAMAAAAZAAAAAwAAAAMAAAAZAAEAAwACAAMAAAAaAAAAAwACAAAAAAAaAAEAAwABAAAAAAAbAAAAAwACAAEAAAAbAAEAAwABAAEAAAAJAAAAAwACAAAAAAAJAAEAAwABAAAAAAAKAAAAAwACAAEAAAAKAAEAAwABAAEAAAALAAAAAwAAAAMAAAALAAEAAwACAAMAAAAMAAAAAwAAAAMAAAAMAAEAAwACAAMAAAANAAAAAwACAAMAAAANAAEAAwACAAMAAAAOAAAAAwACAAMAAAAOAAEAAwACAAMAAAANAP7/AwACAAMAAAAOAP7/AwACAAMAAAAOAP//AwACAAMAAAANAP//AwACAAMAAAAWAP7/AwACAAMAAAAWAP//AwACAAMAAAAXAP//AwACAAMAAAAXAP7/AwACAAMAAAA=")
-tile_set = SubResource("TileSet_iefw6")
+tile_set = ExtResource("3_lyw6m")
 
 [node name="TileMapLayer2" type="TileMapLayer" parent="." unique_id=291176650]
 scale = Vector2(2, 2)

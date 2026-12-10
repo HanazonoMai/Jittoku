@@ -1,0 +1,24 @@
+[gd_resource type="TileSet" format=3 uid="uid://dyhwd6hgcdg2u"]
+
+[ext_resource type="Texture2D" uid="uid://dohju6muhpxji" path="res://Overworld/Tilesets/HIFUUFLOOR.png" id="1_x5yqc"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lh8g8"]
+texture = ExtResource("1_x5yqc")
+texture_region_size = Vector2i(32, 32)
+2:0/0 = 0
+1:0/0 = 0
+2:1/0 = 0
+1:1/0 = 0
+0:1/0 = 0
+0:0/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+2:3/0 = 0
+1:3/0 = 0
+0:3/0 = 0
+
+[resource]
+tile_size = Vector2i(32, 32)
+physics_layer_0/collision_layer = 128
+sources/3 = SubResource("TileSetAtlasSource_lh8g8")
